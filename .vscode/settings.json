@@ -1,0 +1,18 @@
+{
+  "// DAQ Jam": "Settings for the 'VS Arduino' extension (HiTECH-Corporation.vs-arduino).",
+  "// arduinoCliPath": "The extension drives arduino-cli but does not bundle it; this is the one shipped inside Arduino IDE 2.x.",
+
+  "vs-arduino.arduinoCliPath": "C:\\Program Files\\Arduino IDE\\resources\\app\\lib\\backend\\resources\\arduino-cli.exe",
+  "vs-arduino.arduinoDataDir": "C:\\Users\\Uporabnik\\AppData\\Local\\Arduino15",
+
+  "vs-arduino.board": "arduino:avr:uno",
+  "vs-arduino.boardName": "Arduino UNO",
+  "vs-arduino.port": "COM6",
+
+  "// baudRate": "Only the extension's serial monitor uses this. The DAQ Jam link is binary COBS framing, so the monitor will show gibberish -- that is expected, not a fault. Use the openDAQ module to read the stream.",
+  "vs-arduino.baudRate": 115200,
+
+  "files.associations": {
+    "*.ino": "cpp"
+  }
+}

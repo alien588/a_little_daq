@@ -1,0 +1,5 @@
+#pragma once
+#include <coretypes/common.h>
+
+#define BEGIN_NAMESPACE_DAQJAM_USB_MODULE BEGIN_NAMESPACE_OPENDAQ_MODULE(daqjam_usb_module)
+#define END_NAMESPACE_DAQJAM_USB_MODULE END_NAMESPACE_OPENDAQ_MODULE
